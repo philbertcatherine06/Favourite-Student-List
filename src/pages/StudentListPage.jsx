@@ -4,11 +4,9 @@ function StudentListPage() {
   const { students, addToFavourite, isFavourite } = useStudents()
 
   return (
-    <section>
-      <div className="page-heading">
-        <h2>Student List</h2>
-        <p>Add students to your favourites. Duplicates are blocked automatically.</p>
-      </div>
+    <>
+      <h2>Student List</h2>
+      <p>Add students to your favourites. Duplicates are blocked automatically.</p>
 
       <ul className="card-list">
         {students.map((student) => {
@@ -16,11 +14,11 @@ function StudentListPage() {
 
           return (
             <li key={student.id} className="card">
-              <div>
+              <>
                 <h3>{student.name}</h3>
                 <p>Roll number: {student.rollNumber}</p>
                 <p className="muted">ID: {student.id}</p>
-              </div>
+              </>
               <button
                 type="button"
                 className="btn btn-primary"
@@ -33,7 +31,7 @@ function StudentListPage() {
           )
         })}
       </ul>
-    </section>
+    </>
   )
 }
 

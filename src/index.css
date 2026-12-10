@@ -10,21 +10,30 @@
 }
 
 body {
-  margin: 0;
-}
-
-.app {
   max-width: 840px;
   margin: 0 auto;
   padding: 32px 20px 48px;
 }
 
 .topbar {
-  display: flex;
-  justify-content: space-between;
-  gap: 24px;
-  align-items: flex-end;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px 24px;
+  align-items: end;
   margin-bottom: 28px;
+}
+
+.topbar .eyebrow {
+  grid-column: 1;
+}
+
+.topbar h1 {
+  grid-column: 1;
+}
+
+.topbar .nav {
+  grid-column: 2;
+  grid-row: 1 / span 2;
 }
 
 .eyebrow {
@@ -68,11 +77,15 @@ h1 {
   color: #fff;
 }
 
-.page-heading {
-  margin-bottom: 18px;
+h2 {
+  margin-bottom: 4px;
 }
 
-.page-heading p,
+h2 + p {
+  margin-bottom: 18px;
+  color: #64748b;
+}
+
 .muted {
   color: #64748b;
 }
@@ -90,10 +103,20 @@ h1 {
   border: 1px solid #e2e8f0;
   border-radius: 16px;
   padding: 16px 18px;
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 1fr auto;
   align-items: center;
-  gap: 16px;
+  gap: 2px 16px;
+}
+
+.card h3,
+.card p {
+  grid-column: 1;
+}
+
+.card .btn {
+  grid-column: 2;
+  grid-row: 1 / span 3;
 }
 
 .btn {
@@ -131,11 +154,21 @@ h1 {
 @media (max-width: 640px) {
   .topbar,
   .card {
-    flex-direction: column;
-    align-items: stretch;
+    grid-template-columns: 1fr;
+  }
+
+  .topbar .nav,
+  .card .btn {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .nav {
+    justify-content: stretch;
   }
 
   .nav a {
     text-align: center;
+    flex: 1;
   }
 }

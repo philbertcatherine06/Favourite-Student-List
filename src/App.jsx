@@ -4,12 +4,12 @@ import FavouriteStudentsPage from './pages/FavouriteStudentsPage.jsx'
 
 function App() {
   return (
-    <div className="app">
+    <>
       <header className="topbar">
-        <div>
+        <>
           <p className="eyebrow">React Router &amp; useContext</p>
           <h1>Favourite Student List</h1>
-        </div>
+        </>
         <nav className="nav">
           <NavLink to="/" end>
             Student List
@@ -18,13 +18,13 @@ function App() {
         </nav>
       </header>
 
-      <main className="page">
+      <main>
         <Routes>
           <Route path="/" element={<StudentListPage />} />
           <Route path="/favourites" element={<FavouriteStudentsPage />} />
         </Routes>
       </main>
-    </div>
+    </>
   )
 }
 

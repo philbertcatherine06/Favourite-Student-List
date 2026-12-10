@@ -3,12 +3,12 @@ import { createContext, useContext, useMemo, useState } from 'react'
 const StudentContext = createContext(null)
 
 const INITIAL_STUDENTS = [
-  { id: 'STU001', name: 'Aisha Rahman', rollNumber: '101' },
-  { id: 'STU002', name: 'Ben Carter', rollNumber: '102' },
-  { id: 'STU003', name: 'Chloe Nguyen', rollNumber: '103' },
-  { id: 'STU004', name: 'Diego Alvarez', rollNumber: '104' },
-  { id: 'STU005', name: 'Elena Petrova', rollNumber: '105' },
-  { id: 'STU006', name: 'Farhan Malik', rollNumber: '106' },
+  { id: 'STU001', name: 'Philbert', rollNumber: '101' },
+  { id: 'STU002', name: 'Catherine Victoria', rollNumber: '102' },
+  { id: 'STU003', name: 'Jean Claude', rollNumber: '103' },
+  { id: 'STU004', name: 'Phillipe Louise', rollNumber: '104' },
+  { id: 'STU005', name: 'Floraence', rollNumber: '105' },
+  { id: 'STU006', name: 'John Francis', rollNumber: '106' },
 ]
 
 export function StudentProvider({ children }) {

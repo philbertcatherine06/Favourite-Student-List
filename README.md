@@ -13,8 +13,7 @@ Open http://127.0.0.1:5174/
 
 ## Live site
 
-- Vercel: https://favourite-student-list-swart.vercel.app
-- GitHub Pages: https://philbertcatherine06.github.io/Favourite-Student-List/
+Vercel: https://favourite-student-list-swart.vercel.app
 
 - Student List: `/`
 - Favourite Students: `/favourites`
